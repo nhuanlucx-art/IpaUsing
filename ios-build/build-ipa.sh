@@ -10,7 +10,7 @@ TEAM="${DEVELOPMENT_TEAM:-}"
 BUNDLE_ID="${BUNDLE_ID:-com.DefaultCompany.DragonBoy002}"
 BUILD_NUMBER="${BUILD_NUMBER:-1}"
 OUT="$ROOT/ios-build/out"
-ARCHIVE="$OUT/NroChamPa.xcarchive"
+ARCHIVE="$OUT/NgocRong2.app.xcarchive"
 EXPORT_DIR="$OUT/ipa"
 APP_NAME="NroChamPa"
 
